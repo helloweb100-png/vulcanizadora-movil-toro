@@ -173,6 +173,11 @@ section{position:relative}
 @keyframes redraw{0%{stroke-dashoffset:1}22%,86%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
 .hero__sub{font-size:1.1rem;color:#d4d4d8;max-width:40rem}
 .hero__sub strong{color:var(--y);font-weight:600}
+.hero__help{display:flex;flex-direction:column;gap:.8rem;width:100%;max-width:26rem;padding:.2rem 0 .3rem 1.1rem;border-left:4px solid var(--y)}
+.hero__help-t{font-family:var(--f-d);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(1.55rem,7vw,2.1rem);line-height:.98;color:var(--bone)}
+.hero__help-t span{display:block;color:var(--y)}
+.hero__help-b{display:flex;flex-wrap:wrap;gap:.6rem}
+.hero__help-b .btn{flex:1 1 9.5rem;padding-inline:1.1rem}
 .hero__cta{display:flex;flex-direction:column;gap:.8rem;width:100%;max-width:26rem}
 .hero__call{font-family:var(--f-m);font-size:.8rem;color:var(--mute)}
 .hero__call a{color:var(--y);text-decoration:none;border-bottom:1px solid rgba(255,196,0,.4)}
